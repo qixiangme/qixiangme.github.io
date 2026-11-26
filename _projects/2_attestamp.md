@@ -3,9 +3,10 @@ layout: page
 title: Attestamp
 description: Remote attestation that makes the hash of code running in a TEE trustworthy
 logo: /assets/img/projects/attestamp.svg
-importance: 2
+importance: 3
 category: work
 github: https://github.com/spicslab-kr/tee-blockchain
+org: "SPICS Lab × Datarmor · 2026"
 ---
 
 **[SPICS Lab](https://spicslab.kr/), Kyung Hee University × [Datarmor](https://datarmor.ai/) · 2026 · Go, AWS Nitro Enclaves, Ethereum/Solidity**

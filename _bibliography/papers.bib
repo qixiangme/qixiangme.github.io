@@ -1,0 +1,14 @@
+---
+---
+
+@inproceedings{lee2026ksc,
+  abbr      = {KSC 2026},
+  title     = {Third-Party Remote Attestation of TEE-Based SaaS Using a Blockchain Registry},
+  author    = {Lee, Changmin and Nam, Kevin},
+  booktitle = {Korea Software Congress (KSC 2026)},
+  publisher = {Korean Institute of Information Scientists and Engineers (KIISE)},
+  year      = {2026},
+  abstract  = {When SaaS runs inside a TEE, remote attestation gives users a measurement (code hash), but only the provider knows which code produced it, so users still have to trust the provider. We propose a scheme in which the provider publishes its source and build environment, a third-party auditor rebuilds it in the same environment, and registers the signed measurement in an Ethereum registry contract. Users then check the measurement returned by the TEE against the registered value. We implemented the scheme on AWS Nitro Enclaves and Ethereum mainnet. Builds of nginx, haproxy, and memcached produced identical measurements on two different EC2 instances, and a single verification took about 3 seconds with 21 MB of peak memory, light enough to run on a phone or laptop.},
+  bibtex_show = {true},
+  selected  = {true},
+}

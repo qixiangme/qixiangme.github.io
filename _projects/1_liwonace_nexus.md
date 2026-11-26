@@ -6,6 +6,8 @@ logo: /assets/img/projects/liwonace.svg
 importance: 1
 category: work
 github: https://github.com/qixiangme/liwonace-nexus
+org: "Liwonace · 2026"
+highlight: "Top-2 · Open Source Developer Competition 2026"
 ---
 
 **[Liwonace](https://liwonace.co.kr/) · 2026 · Kotlin/Spring AI, Go, React, PostgreSQL + pgvector, Ollama**

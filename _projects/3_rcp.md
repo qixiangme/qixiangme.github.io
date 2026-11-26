@@ -3,9 +3,10 @@ layout: page
 title: Return Cloud Platform
 description: Student cloud platform on OpenStack, built and run by the RETURN club
 logo: /assets/img/projects/rcp.svg
-importance: 3
+importance: 2
 category: work
 github: https://github.com/KHU-RETURN/rcp-server
+org: "RETURN, KHU CSE · 2025–"
 ---
 
 **RETURN, Kyung Hee University · 2025– · Go (Gin), OpenStack, WebAssembly, Cloudflare**
