@@ -39,16 +39,10 @@ Computer Science and Engineering student at **Kyung Hee University**, interested
 
 #### Projects
 
-<div class="projects">
-  <div class="row row-cols-1 row-cols-md-3">
-    {% assign main = site.projects | where: "category", "work" | sort: "importance" %}
-    {% for project in main %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-</div>
-
-Plus several side projects — see [projects](/projects/).
+- **[Liwonace Nexus](https://github.com/qixiangme/liwonace-nexus)** — [Liwonace](https://liwonace.co.kr/) · 2026 — On-premise MCP-based data search platform · Top-2 finalist, Corporate Designated Task (Liwonace), Open Source Developer Competition 2026 (MSIT/NIPA)
+- **[Return Cloud Platform](https://github.com/KHU-RETURN/rcp-server)** — RETURN, KHU CSE student club · 2025– — Student cloud platform on OpenStack
+- **[Attestamp](https://github.com/spicslab-kr/tee-blockchain)** — [SPICS Lab](https://spicslab.kr/), Kyung Hee University × [Datarmor](https://datarmor.ai/) · 2026 — Remote attestation for TEE workloads with an on-chain measurement registry
+- Plus several side projects — see [projects](/projects/)
 
 #### Security & Open Source
 
